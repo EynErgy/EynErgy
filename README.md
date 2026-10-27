@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning everything 🤣
 - 👯 I’m looking to collaborate with other content creators
-- 🥅 2023 Goals: Contribute more to Open Source projects
+- 🥅 2027 Goals: Contribute more to Open Source projects and work on my projects
 - ⚡ Fun fact: I love photography, 3d printing, machining, audio, painting and gaming
 
 
